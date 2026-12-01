@@ -1,15 +1,15 @@
 <!--
-  SIVA SURIYA | MONOCHROME DEVELOPER EDITION
+  SIVA SURIYA | BLACK & GOLD EDITION
 -->
 
 <div align="center">
 
-<img src="./download.png" width="100%" alt="Siva Suriya Banner"/>
+<img src="./download.png" width="100%" alt="Siva Suriya Black and Gold Banner"/>
 
 <br/>
 
 <a href="https://git.io">
-  <img src="https://demolab.com" alt="Typing SVG" />
+  <img src="https://demolab.com" alt="ASPIRING SOFTWARE ENGINEER · FULL STACK DEVELOPER · GEN AI BUILDER" />
 </a>
 
 <br/>
@@ -58,13 +58,13 @@ I am an Information Technology student passionate about **software engineering**
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚪ SpringScout</h3>
+      <h3>🟡 SpringScout</h3>
       <p><b>AI-Powered Spring Boot Migration Assistant</b></p>
       <p>Helps Java developers navigate version upgrades using documentation ingestion and Retrieval-Augmented Generation (RAG).</p>
       <p><code>Python</code> · <code>Gemini</code> · <code>Groq</code> · <code>PostgreSQL</code> · <code>RAG</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>⚪ EeveeView</h3>
+      <h3>🟡 EeveeView</h3>
       <p><b>AI-Powered Interview Practice Platform</b></p>
       <p>Interactive technical interview simulator featuring dynamic AI-driven questioning and a character-inspired interviewer.</p>
       <p><code>JavaScript</code> · <code>AI APIs</code> · <code>Web Dev</code></p>
@@ -72,13 +72,13 @@ I am an Information Technology student passionate about **software engineering**
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚪ SmartStock</h3>
+      <h3>🟡 SmartStock</h3>
       <p><b>Full-Stack Inventory & Stock Tracker</b></p>
       <p>End-to-end inventory management system built with RESTful backend APIs and relational database persistence.</p>
       <p><code>JavaScript</code> · <code>Node.js</code> · <code>Express</code> · <code>MySQL</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>⚪ GenAI Chatbot</h3>
+      <h3>🟡 GenAI Chatbot</h3>
       <p><b>Low-Latency Conversational AI</b></p>
       <p>Lightweight REST API chatbot powered by Google's Gemini API with built-in response latency tracking.</p>
       <p><code>Python</code> · <code>FastAPI</code> · <code>Gemini API</code></p>
@@ -97,7 +97,7 @@ I am an Information Technology student passionate about **software engineering**
 
 <br/>
 
-<img src="https://demolab.com" width="75%"/>
+<img src="https://herokuapp.com" width="75%"/>
 
 </div>
 
@@ -107,7 +107,7 @@ I am an Information Technology student passionate about **software engineering**
 
 <div align="center">
 
-<img src="https://githubusercontent.com" width="100%" alt="Monochrome contribution snake"/>
+<img src="https://githubusercontent.com" width="100%" alt="Black and gold contribution snake"/>
 
 </div>
 
@@ -127,7 +127,5 @@ I am an Information Technology student passionate about **software engineering**
 ### NO SHORTCUTS. JUST CONSISTENT WORK.
 
 *Every commit is another step forward.*
-
-<img src="https://vercel.app" width="100%"/>
 
 </div>
