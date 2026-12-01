@@ -107,7 +107,8 @@ I am an Information Technology student passionate about **software engineering**
 
 <div align="center">
 
-<img src="https://githubusercontent.com" width="100%" alt="Black and gold contribution snake"/>
+<img src="../output/github-snake-gold.svg" width="100%" alt="Black and gold contribution snake"/>
+
 
 </div>
 
