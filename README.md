@@ -4,7 +4,8 @@
 
 <div align="center">
 
-<img src="./Picsart_26-12-01_20-46-10-172.jpg.jpeg" width="100%" alt="Siva Suriya Banner"/>
+<img src="./download.png" width="100%" alt="Siva Suriya Banner"/>
+
 
 <br/>
 
