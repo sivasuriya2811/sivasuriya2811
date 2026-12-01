@@ -6,7 +6,6 @@
 
 <img src="./download.png" width="100%" alt="Siva Suriya Banner"/>
 
-
 <br/>
 
 <a href="https://git.io">
@@ -108,7 +107,7 @@ I am an Information Technology student passionate about **software engineering**
 
 <div align="center">
 
-<img src="https://githubusercontent.com" width="100%" alt="Contribution snake animation"/>
+<img src="https://githubusercontent.com" width="100%" alt="Monochrome contribution snake"/>
 
 </div>
 
