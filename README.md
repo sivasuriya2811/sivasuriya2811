@@ -1,11 +1,10 @@
 <!--
   SIVA SURIYA | STREET DEVELOPER EDITION
-  Replace placeholder links with your actual assets.
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:350000,100:850000&height=200&section=header&text=SIVA%20SURIYA&fontSize=55&fontColor=FFFFFF&fontAlignY=40&desc=CODE%20%7C%20BUILD%20%7C%20REPEAT&descSize=17&descAlignY=65&animation=fadeIn" width="100%"/>
+<img src="./Picsart_26-12-01_20-46-10-172.jpg.jpeg" width="100%" alt="Siva Suriya Banner"/>
 
 ### ASPIRING SOFTWARE ENGINEER | FULL STACK DEVELOPER
 
@@ -22,16 +21,16 @@
 ## `01` // WHO AM I?
 
 ```bash
-$ whoami
+\$ whoami
 Siva Suriya - Aspiring Software Engineer
 
-$ location
+\$ location
 Chennai, India
 
-$ current_focus
+\$ current_focus
 Full Stack Development | Generative AI | DSA
 
-$ mindset
+\$ mindset
 Learn. Build. Break. Improve. Repeat.
 ```
 
