@@ -12,7 +12,7 @@ arr = np.array(base)
 # Sample the exact dark card background color inside the terminal window
 bg_color = tuple(int(c) for c in arr[int(h * 0.25), int(w * 0.85)])
 
-# Cover the 3 macOS window circles on the top-left of the terminal card
+# Cover the 3 window circles on the top-left of the terminal card
 draw_base = ImageDraw.Draw(base)
 draw_base.rectangle([int(w * 0.02), int(h * 0.03), int(w * 0.16), int(h * 0.16)], fill=bg_color)
 arr = np.array(base)
@@ -65,7 +65,7 @@ for line_idx, (y1, y2) in enumerate(lines):
         frame = base.copy()
         draw = ImageDraw.Draw(frame)
 
-        # Hide everything below the current line completely (from left_x to right_x)
+        # Hide everything below the current line completely
         if y2 + 1 < bot_y:
             draw.rectangle([left_x, y2 + 1, right_x, bot_y], fill=bg_color)
         # Hide the untyped right portion of the current line
