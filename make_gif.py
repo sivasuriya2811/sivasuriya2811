@@ -9,24 +9,24 @@ if bbox:
 w, h = base.size
 arr = np.array(base)
 
-# Sample the exact dark card background color inside the terminal window
+# Sample the exact dark background color inside the terminal card
 bg_color = tuple(int(c) for c in arr[int(h * 0.25), int(w * 0.85)])
 
-# Cover the 3 window circles on the top-left of the terminal card
+# Permanently cover the 3 macOS window circles on the top-left of the card
 draw_base = ImageDraw.Draw(base)
-draw_base.rectangle([int(w * 0.02), int(h * 0.03), int(w * 0.16), int(h * 0.16)], fill=bg_color)
+draw_base.rectangle([int(w * 0.015), int(h * 0.02), int(w * 0.20), int(h * 0.16)], fill=bg_color)
 arr = np.array(base)
 
-# Use wide margins inside the card border so zero characters ever peek out
-top_y = int(h * 0.18)
-bot_y = int(h * 0.94)
-left_x = int(w * 0.025)
-right_x = int(w * 0.975)
+# Cover the entire inner text area from edge to edge so zero letters ever peek out
+top_y = int(h * 0.17)
+bot_y = int(h * 0.95)
+left_x = int(w * 0.015)
+right_x = int(w * 0.985)
 
-# Automatically detect vertical row bands where text exists
+# Detect each horizontal row of text automatically
 text_region = arr[top_y:bot_y, left_x:right_x, :3]
 diff = np.abs(text_region.astype(int) - np.array(bg_color[:3])).sum(axis=2)
-row_has_text = (diff > 25).any(axis=1)
+row_has_text = (diff > 20).any(axis=1)
 
 lines = []
 in_line = False
@@ -42,18 +42,18 @@ for r, active in enumerate(row_has_text):
 
 frames = []
 
-# 1. Start with a completely empty terminal window (5 frames)
+# 1. Start with a completely blank terminal window (6 frames)
 empty = base.copy()
 draw = ImageDraw.Draw(empty)
 draw.rectangle([left_x, top_y, right_x, bot_y], fill=bg_color)
-for _ in range(5):
+for _ in range(6):
     frames.append(empty.convert("P", palette=Image.ADAPTIVE))
 
-# 2. Type each line left-to-right with a gold cursor
+# 2. Type each line left-to-right with a glowing gold cursor
 last_cursor_box = None
 for line_idx, (y1, y2) in enumerate(lines):
     line_strip = diff[y1 - top_y : y2 - top_y, :]
-    col_has_text = (line_strip > 25).any(axis=0)
+    col_has_text = (line_strip > 20).any(axis=0)
     active_cols = np.where(col_has_text)[0]
     if len(active_cols) == 0:
         continue
@@ -65,13 +65,13 @@ for line_idx, (y1, y2) in enumerate(lines):
         frame = base.copy()
         draw = ImageDraw.Draw(frame)
 
-        # Hide everything below the current line completely
+        # Completely hide all rows below the active line
         if y2 + 1 < bot_y:
             draw.rectangle([left_x, y2 + 1, right_x, bot_y], fill=bg_color)
-        # Hide the untyped right portion of the current line
+        # Completely hide the untyped right portion of the active line
         if cur_x < right_x:
             draw.rectangle([cur_x, y1, right_x, y2 + 1], fill=bg_color)
-        # Draw the glowing gold typing cursor right at the tip
+        # Draw the gold typing cursor
         cursor_box = [cur_x + 2, y1 + 1, cur_x + 11, y2 - 1]
         draw.rectangle(cursor_box, fill=(255, 215, 0, 255))
         last_cursor_box = cursor_box
@@ -87,4 +87,4 @@ for blink in range(14):
     frames.append(frame.convert("P", palette=Image.ADAPTIVE))
 
 frames[0].save("whoami.gif", save_all=True, append_images=frames[1:], duration=55, loop=0)
-print("Done! Saved clean typing animation to whoami.gif")
+print("Done! Saved clean whoami.gif")
