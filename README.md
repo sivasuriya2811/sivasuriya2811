@@ -23,7 +23,8 @@
 ## `01` // WHO AM I?
 
 <div align="center">
-  <img src="./whoami.svg" width="100%" alt="Who Am I Terminal"/>
+ <img src="./whoami.gif" width="100%" alt="Who Am I Terminal"/>
+
 </div>
 
 <br/>
