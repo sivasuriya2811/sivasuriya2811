@@ -7,21 +7,26 @@ if bbox:
     base = base.crop(bbox)
 
 w, h = base.size
+arr = np.array(base)
 
 # Sample the exact dark card background color inside the terminal window
-arr = np.array(base)
 bg_color = tuple(int(c) for c in arr[int(h * 0.25), int(w * 0.85)])
 
-# Define the text area inside the Ray.so card (below the top window bar)
-top_y = int(h * 0.22)
-bot_y = int(h * 0.88)
-left_x = int(w * 0.06)
-right_x = int(w * 0.96)
+# Cover the 3 macOS window circles on the top-left of the terminal card
+draw_base = ImageDraw.Draw(base)
+draw_base.rectangle([int(w * 0.02), int(h * 0.03), int(w * 0.16), int(h * 0.16)], fill=bg_color)
+arr = np.array(base)
+
+# Use wide margins inside the card border so zero characters ever peek out
+top_y = int(h * 0.18)
+bot_y = int(h * 0.94)
+left_x = int(w * 0.025)
+right_x = int(w * 0.975)
 
 # Automatically detect vertical row bands where text exists
 text_region = arr[top_y:bot_y, left_x:right_x, :3]
 diff = np.abs(text_region.astype(int) - np.array(bg_color[:3])).sum(axis=2)
-row_has_text = (diff > 30).any(axis=1)
+row_has_text = (diff > 25).any(axis=1)
 
 lines = []
 in_line = False
@@ -33,22 +38,22 @@ for r, active in enumerate(row_has_text):
     elif not active and in_line:
         in_line = False
         if r - start_r >= 4:
-            lines.append((top_y + start_r - 2, top_y + r + 2))
+            lines.append((top_y + start_r - 3, top_y + r + 3))
 
 frames = []
 
-# 1. Start with a completely empty terminal window (4 frames)
+# 1. Start with a completely empty terminal window (5 frames)
 empty = base.copy()
 draw = ImageDraw.Draw(empty)
 draw.rectangle([left_x, top_y, right_x, bot_y], fill=bg_color)
-for _ in range(4):
+for _ in range(5):
     frames.append(empty.convert("P", palette=Image.ADAPTIVE))
 
 # 2. Type each line left-to-right with a gold cursor
 last_cursor_box = None
 for line_idx, (y1, y2) in enumerate(lines):
     line_strip = diff[y1 - top_y : y2 - top_y, :]
-    col_has_text = (line_strip > 30).any(axis=0)
+    col_has_text = (line_strip > 25).any(axis=0)
     active_cols = np.where(col_has_text)[0]
     if len(active_cols) == 0:
         continue
@@ -60,7 +65,7 @@ for line_idx, (y1, y2) in enumerate(lines):
         frame = base.copy()
         draw = ImageDraw.Draw(frame)
 
-        # Hide everything below the current line
+        # Hide everything below the current line completely (from left_x to right_x)
         if y2 + 1 < bot_y:
             draw.rectangle([left_x, y2 + 1, right_x, bot_y], fill=bg_color)
         # Hide the untyped right portion of the current line
@@ -82,4 +87,4 @@ for blink in range(14):
     frames.append(frame.convert("P", palette=Image.ADAPTIVE))
 
 frames[0].save("whoami.gif", save_all=True, append_images=frames[1:], duration=55, loop=0)
-print("Done! Saved true typing animation to whoami.gif")
+print("Done! Saved clean typing animation to whoami.gif")
