@@ -26,10 +26,9 @@
   <img src="./whoami.svg" width="100%" alt="Who Am I Terminal"/>
 </div>
 
+<br/>
+
 > I am an Information Technology student passionate about **software engineering**, **scalable backend systems**, and **AI-powered applications**. I enjoy building practical tools from scratch and understanding how complex systems operate under the hood.
-
-
-I am an Information Technology student passionate about **software engineering**, **scalable backend systems**, and **AI-powered applications**. I enjoy building practical tools from scratch and understanding how complex systems operate under the hood.
 
 ---
 
