@@ -34,14 +34,10 @@
 
 ## `02` // TECH ARSENAL
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | <kbd>&nbsp;Java&nbsp;</kbd> &nbsp;<kbd>&nbsp;Python&nbsp;</kbd> &nbsp;<kbd>&nbsp;JavaScript&nbsp;</kbd> &nbsp;<kbd>&nbsp;SQL&nbsp;</kbd> |
-| **Frontend** | <kbd>&nbsp;HTML5&nbsp;</kbd> &nbsp;<kbd>&nbsp;CSS3&nbsp;</kbd> &nbsp;<kbd>&nbsp;React&nbsp;</kbd> |
-| **Backend & DB** | <kbd>&nbsp;FastAPI&nbsp;</kbd> &nbsp;<kbd>&nbsp;Node.js&nbsp;</kbd> &nbsp;<kbd>&nbsp;Express&nbsp;</kbd> &nbsp;<kbd>&nbsp;MySQL&nbsp;</kbd> &nbsp;<kbd>&nbsp;PostgreSQL&nbsp;</kbd> |
-| **AI & DevOps** | <kbd>&nbsp;Gemini AI&nbsp;</kbd> &nbsp;<kbd>&nbsp;Git&nbsp;</kbd> &nbsp;<kbd>&nbsp;GitHub&nbsp;</kbd> &nbsp;<kbd>&nbsp;Docker&nbsp;</kbd> |
+<div align="center">
+  <img src="./tech_arsenal.gif" width="100%" alt="Animated Black and Gold Tech Stack"/>
+</div>
 
----
 
 ## `03` // SELECTED PROJECTS
 
